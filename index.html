@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="xogame.css">
+</head>
+<body>
+
+    <h1>Tic Tac Toe!</h1>
+    <table>
+        <tr>
+            <td id="1" onclick="R1B1()"></td>
+            <td id="2" onclick="R1B2()"></td>
+            <td id="3" onclick="R1B3()"></td>
+        </tr>
+
+        <tr>
+            <td id="4" onclick="R2B1()"></td>
+            <td id="5" onclick="R2B2()"></td>
+            <td id="6" onclick="R2B3()"></td>
+        </tr>
+
+        <tr>
+            <td id="7" onclick="R3B1()"></td>
+            <td id="8" onclick="R3B2()"></td>
+            <td id="9" onclick="R3B3()"></td>
+        </tr>
+    </table>
+<br> 
+<!--Winner & Restart-->
+    <div class="box">
+        <div class="box1">
+            <input type="button" value="" class="input1" id="resText" onclick="chkres() ">
+        </div>
+<br>
+        <div class="box2">
+            <input type="button" value=" &#x27F3; RESTART " class="input2" onclick="restart()">
+        </div>
+    </div>
+
+<!--Script Page-->
+    <script src="./xogame.js"></script>
+    <!--<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/js/all.min.js" integrity="sha512-gBYquPLlR76UWqCwD06/xwal4so02RjIR0oyG1TIhSGwmBTRrIkQbaPehPF8iwuY9jFikDHMGEelt0DtY7jtvQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>-->
+
+</body>
+</html>
